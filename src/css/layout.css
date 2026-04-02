@@ -1,0 +1,64 @@
+#game-container {
+  width: 100%;
+  max-width: 1000px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.game-header {
+  color: var(--main-color);
+  font-size: 1.5rem;
+}
+
+.words-container {
+  color: var(--sub-color);
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  height: 140px; /* Altura para ~3 líneas de texto */
+  overflow: hidden;
+  position: relative;
+  user-select: none;
+}
+
+.restart-btn {
+  background: transparent;
+  border: none;
+  color: var(--sub-color);
+  cursor: pointer;
+  margin: 0 auto;
+  display: block;
+  transition: color 0.2s;
+}
+
+.restart-btn:hover {
+  color: var(--text-color);
+}
+
+/* Utilidad para ocultar pantallas suavemente */
+.hidden {
+  display: none !important;
+}
+
+/* Estilos de los resultados */
+.results-area {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  text-align: center;
+}
+
+.result-group h3 {
+  color: var(--sub-color);
+  font-size: 1.5rem;
+  font-weight: normal;
+  margin-bottom: 0.5rem;
+}
+
+.result-group p {
+  color: var(--main-color);
+  font-size: 4rem;
+  font-weight: bold;
+}

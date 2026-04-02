@@ -1,0 +1,11 @@
+:root {
+  --bg-color: #323437;
+  --main-color: #e2b714;
+  --caret-color: #e2b714;
+  --sub-color: #646669;
+  --text-color: #d1d0c5;
+  --error-color: #ca4754;
+  
+  --font-family: 'JetBrains Mono', monospace, sans-serif;
+  --font-size: 1.5rem;
+}

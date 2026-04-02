@@ -1,0 +1,31 @@
+
+.word {
+  display: flex;
+  margin: 0.25rem 0.5rem; 
+}
+
+.letter {
+  position: relative;
+  transition: color 0.1s ease;
+}
+
+.letter.correct { color: var(--text-color); }
+.letter.incorrect { color: var(--error-color); }
+
+.letter.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 5%;
+  bottom: 5%;
+  width: 2px;
+  background-color: var(--caret-color);
+  animation: blink 1s infinite step-end;
+  z-index: 10;
+}
+
+/* Animación de parpadeo */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
